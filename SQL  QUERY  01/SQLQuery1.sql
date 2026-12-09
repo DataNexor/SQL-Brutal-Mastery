@@ -1,0 +1,8 @@
+-- RETRIVE ALL CUSTOMER DATA --
+SELECT*
+FROM customers
+
+--  RETRIVE ALL ORDERS DATA
+
+SELECT*
+FROM customers
