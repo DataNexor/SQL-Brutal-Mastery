@@ -1,0 +1,10 @@
+-- find the avg score  of customers --
+
+SELECT 
+CustomerID,
+Score,
+COALESCE(Score, 0) Score2,
+AVG(Score) OVER() AvgScore,
+AVG(COALESCE(Score,0)) OVER() AvgScore2
+
+FROM Sales.Customers

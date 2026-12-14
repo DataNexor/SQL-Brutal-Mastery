@@ -1,0 +1,10 @@
+-- ABS --
+
+-- NEGATIVE NUMBER TO POSITIVE NUMBER -- 
+
+SELECT 
+
+-10,
+ABS(-10) AS col01, 
+ABS(10) AS col01
+
